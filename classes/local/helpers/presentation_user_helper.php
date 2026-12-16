@@ -123,14 +123,11 @@ class presentation_user_helper {
      * @return void
      */
     public static function delete_owned_user(\stdClass $user): void {
-        global $CFG;
-
         if (!self::matches_owned_user($user)) {
             return;
         }
 
-        require_once($CFG->dirroot . '/user/lib.php');
-        user_delete_user($user);
+        \core\user::delete_user($user);
         unset_config(self::USERID_CONFIG, 'bbbext_bnx');
     }
 
