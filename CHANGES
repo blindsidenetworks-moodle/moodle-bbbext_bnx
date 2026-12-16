@@ -1,5 +1,6 @@
 1.3.1 (December 16, 2026)
 - fix: Disable the multiple-presentation override and warn administrators when Web services authentication is disabled, without blocking installation or changing the saved setting (GIT-55).
+- fix: Delete the BNX presentation service account with `\core\user::delete_user()`, as `user_delete_user()` is deprecated since Moodle 5.3 (MDL-82650).
 - feat: Fetch and update recordings on the BigBlueButton server of their activity when mod_bigbluebuttonbn can choose a server per activity; unchanged on versions without that API.
 - feat: Add the `bbbext_bnx\hook\register_organisation_providers` hook. Providers tell which organisation owns a course; the first that knows a course wins and the site answers for the others.
 - feat: Take the meeting logo, the callback, logout and presentation URLs, and the origin server name of a meeting from the organisation that owns its course. Meetings of courses of the site are unchanged.
