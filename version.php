@@ -26,8 +26,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component    = 'bbbext_bnx';
-$plugin->release      = '1.3';
-$plugin->version      = 2026110503;
+$plugin->release      = '1.3.1';
+$plugin->version      = 2026110504;
 $plugin->requires     = 2026071400; // Moodle 5.3.0 minimum.
 $plugin->supported    = [503, 503];
 $plugin->maturity     = MATURITY_STABLE;

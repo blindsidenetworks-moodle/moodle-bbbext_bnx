@@ -293,6 +293,8 @@ See:
   BNX 1.3 beta 3 presentation-service-account hardening
 - [docs/release-notes/1.3.md](docs/release-notes/1.3.md) for the BNX 1.3
   stable release notes
+- [docs/release-notes/1.3.1.md](docs/release-notes/1.3.1.md) for the BNX 1.3.1
+  organisation, recording-server, and reporting changes
 
 ## Related plugins
 

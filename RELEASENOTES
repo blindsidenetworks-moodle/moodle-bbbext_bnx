@@ -1,5 +1,8 @@
-Unreleased
+1.3.1 (December 16, 2026)
 - fix: BNX installs when Web services authentication is disabled, warns administrators, and uses the core single-presentation behaviour until the prerequisite is enabled.
+- feat: Recordings are fetched from the BigBlueButton server of their activity on Moodle versions that can use a different server for each activity.
+- feat: On sites where courses belong to different organisations, each meeting uses the logo and the domain of the organisation that owns its course, whoever starts it.
+- feat: Other plugins can limit the courses shown in reports that cover more than one activity, for example to the organisation the viewer works in.
 
 1.3 (November 12, 2026)
 - feat: BNX 1.3 is now a stable release for Moodle 5.3.

@@ -37,6 +37,17 @@ instead of adding cross-plugin enablement logic.
 BNX's hooks live in `classes/bigbluebuttonbn/`. Put domain behavior in helpers
 or services rather than growing a hook class into a second parent module.
 
+### Moodle hooks provided by BNX
+
+Plugins that depend on BNX can listen to these hooks in their `db/hooks.php`:
+
+| Hook | Since | Purpose |
+| --- | --- | --- |
+| `\bbbext_bnx\hook\register_organisation_providers` | 1.3.1 | Add an `organisation_provider` that tells which organisation owns a course. Providers are asked by callback priority; the first that knows a course wins, and the site answers for the others. BNX takes the meeting logo, the meeting URLs, and the origin server name from that organisation. |
+| `\bbbext_bnx\hook\filter_report_courses` | 1.3.1 | Add SQL conditions on the course of reports that cover more than one activity. Conditions come on top of the capability checks of the report. Use parameter names from `\core_reportbuilder\local\helpers\database::generate_param_name()`. |
+
+A listener must check its own enabled state and add nothing while disabled.
+
 ### Sidecar lifecycle contract
 
 BNX publishes `\bbbext_bnx\event\state_changed` when its enabled state changes.
